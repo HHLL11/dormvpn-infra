@@ -1,0 +1,12 @@
+# Copy into private/ and replace placeholders. Never commit real values.
+provider: aws-or-oci
+region: REGION_ID
+instance_type: ARM64_SHAPE
+image: OFFICIAL_UBUNTU_ARM64_IMAGE
+server_ipv4: 198.51.100.10
+ssh_user: ubuntu
+ssh_key_file: private/ssh-key
+known_hosts_file: private/known_hosts
+admin_ipv4_cidr: 198.51.100.25/32
+root_volume_gib: 20
+dashboard_private_host: example.tailnet.ts.net

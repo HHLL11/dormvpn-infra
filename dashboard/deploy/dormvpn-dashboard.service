@@ -1,0 +1,22 @@
+[Unit]
+Description=DormVPN private read-only dashboard
+After=network-online.target
+
+[Service]
+Type=simple
+User=dormvpn-dashboard
+Group=dormvpn-dashboard
+WorkingDirectory=/opt/dormvpn
+ExecStart=/usr/bin/python3 /opt/dormvpn/dashboard/app.py --port 8765 --secure-cookie
+Restart=on-failure
+RestartSec=5
+NoNewPrivileges=true
+ProtectSystem=strict
+ProtectHome=true
+PrivateTmp=true
+RestrictSUIDSGID=true
+CapabilityBoundingSet=
+UMask=0027
+
+[Install]
+WantedBy=multi-user.target

@@ -1,0 +1,17 @@
+[Unit]
+Description=DormVPN local read-only snapshot collector
+After=hiddify-panel.service
+
+[Service]
+Type=oneshot
+User=root
+Group=dormvpn-dashboard
+WorkingDirectory=/opt/dormvpn
+ExecStart=/usr/bin/python3 /opt/dormvpn/dashboard/collector.py --local
+NoNewPrivileges=true
+ProtectSystem=strict
+ReadWritePaths=/opt/dormvpn/private
+ProtectHome=true
+PrivateTmp=true
+RestrictSUIDSGID=true
+UMask=0027

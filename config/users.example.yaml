@@ -1,0 +1,14 @@
+# Illustrative policy only. Actual UUIDs and subscriptions stay in encrypted private backup.
+users:
+  - name: Member-01
+    quota_gib: 30
+    reset_days: 30
+  - name: Member-02
+    quota_gib: 20
+    reset_days: 30
+  - name: Member-03
+    quota_gib: 20
+    reset_days: 30
+  - name: Member-04
+    quota_gib: 20
+    reset_days: 30
