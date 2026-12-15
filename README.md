@@ -1,5 +1,7 @@
 # DormVPN infrastructure archive
 
+> Open-source toolkit automating secure VPN deployment for dormitory and campus networks: ARM64 Linux single-host proxy infrastructure with per-user quotas, a private read-only monitoring dashboard, backup/restore and cost-control runbooks. Built for small trusted groups sharing restricted campus connections. Architecture and deployment guides below (Chinese).
+
 供小型、可信任用户组复用的 ARM64 Linux 单机代理与私人只读监控工程。此仓库保存**代码和操作文档**，不保存生产用户、订阅、密钥或服务器备份。
 
 ## 架构
